@@ -34,6 +34,13 @@ With the `standard` profile, GateGuard asks for facts before the first Bash
 command and the first write of each file. Answer and retry. To turn only that
 off, set `ECC_GATEGUARD=off` in the `env` of `~/.claude/settings.json`.
 
+## Handoffs
+
+Work-in-progress notes for continuing a session on another device; no
+business figures, credentials or exports.
+
+- [2026-10-29 smartup-service deploy + dashboard Track A](handoffs/2026-10-29-smartup.md)
+
 ## ecc/patch_ecc_hooks.js
 
 Fixes the ECC plugin (`ecc@ecc`, affaan-m/everything-claude-code) hooks on Windows.
